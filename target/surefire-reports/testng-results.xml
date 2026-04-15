@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-03T12:49:48 IST" name="Surefire suite" finished-at="2026-04-03T12:50:46 IST" duration-ms="57462">
+    <groups>
+    </groups>
+    <test started-at="2026-04-03T12:49:48 IST" name="Surefire test" finished-at="2026-04-03T12:50:46 IST" duration-ms="57462">
+      <class name="tests.ComposeTest">
+        <test-method is-config="true" signature="setUpSuite()[pri:0, instance:tests.ComposeTest@2890c451]" started-at="2026-04-03T12:49:48 IST" name="setUpSuite" finished-at="2026-04-03T12:49:48 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpSuite -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ComposeTest@2890c451]" started-at="2026-04-03T12:49:48 IST" name="setUp" finished-at="2026-04-03T12:49:50 IST" duration-ms="1229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndNavigate()[pri:0, instance:tests.ComposeTest@2890c451]" started-at="2026-04-03T12:49:50 IST" name="loginAndNavigate" finished-at="2026-04-03T12:50:08 IST" duration-ms="18163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndNavigate -->
+        <test-method signature="testReopenAndEditDraft()[pri:12, instance:tests.ComposeTest@2890c451]" started-at="2026-04-03T12:50:08 IST" name="testReopenAndEditDraft" description="TC-16: Reopen a saved draft and edit it, then re-save" finished-at="2026-04-03T12:50:36 IST" duration-ms="27878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testReopenAndEditDraft -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ComposeTest@2890c451]" started-at="2026-04-03T12:50:36 IST" name="tearDown" finished-at="2026-04-03T12:50:46 IST" duration-ms="10183" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testReopenAndEditDraft status=SUCCESS method=ComposeTest.testReopenAndEditDraft()[pri:12, instance:tests.ComposeTest@2890c451] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownSuite()[pri:0, instance:tests.ComposeTest@2890c451]" started-at="2026-04-03T12:50:46 IST" name="tearDownSuite" finished-at="2026-04-03T12:50:53 IST" duration-ms="6985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownSuite -->
+      </class> <!-- tests.ComposeTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

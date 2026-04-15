@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Compose Single Test Runner" verbose="1" preserve-order="true">
+
+    <!-- Use this file to run a single compose test in isolation.
+         Change the <include> method name to the test you want to run:
+           testOpenComposeWindow               (TC-4)
+           testSendEmailAllRequiredFields      (TC-5)
+           testAddCcRecipient                  (TC-6)
+           testAddBccRecipient                 (TC-7)
+           testSaveDraft                       (TC-8)
+           testDiscardDraftWithConfirmation    (TC-9)
+           testCloseComposeWindowWithXButton   (TC-10)
+           testExpandComposeToFullscreen       (TC-11)
+           testSendEmailToMultipleRecipients   (TC-12)
+    -->
+    <test name="Compose Single Test" preserve-order="true">
+        <classes>
+            <class name="tests.ComposeTest">
+                <methods>
+                    <include name="testOpenComposeWindow"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

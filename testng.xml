@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Nubo Regression Suite" verbose="1" preserve-order="true">
+
+    <!-- TC-1, TC-2, TC-3 : Login Tests -->
+    <test name="Login Tests" preserve-order="true">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- TC-4  : Open Compose Window                          -->
+    <!-- TC-5  : Send Email with All Required Fields          -->
+    <!-- TC-6  : Add Cc Recipient                             -->
+    <!-- TC-7  : Add Bcc Recipient                            -->
+    <!-- TC-8  : Save Draft                                   -->
+    <!-- TC-9  : Discard Draft (+ Keep Editing)               -->
+    <!-- TC-10 : Close Compose Window (X Button)              -->
+    <!-- TC-11 : Expand Compose to Fullscreen                 -->
+    <!-- TC-12 : Send Email to Multiple Recipients            -->
+    <test name="Compose Tests" preserve-order="true">
+        <classes>
+            <class name="tests.ComposeTest">
+                <methods>
+                    <include name="testOpenComposeWindow"/>
+                    <include name="testSendEmailAllRequiredFields"/>
+                    <include name="testAddCcRecipient"/>
+                    <include name="testAddBccRecipient"/>
+                    <include name="testSaveDraft"/>
+                    <include name="testDiscardDraftWithConfirmation"/>
+                    <include name="testCloseComposeWindowWithXButton"/>
+                    <include name="testExpandComposeToFullscreen"/>
+                    <include name="testSendEmailToMultipleRecipients"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- TC-13 : Drive File Upload                             -->
+    <test name="Drive Tests" preserve-order="true">
+        <classes>
+            <class name="tests.DriveTest">
+                <methods>
+                    <include name="testDriveFileUpload"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
